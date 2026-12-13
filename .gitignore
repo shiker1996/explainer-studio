@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+.env
+.venv/
+.explainer-studio/
+.agents/
+node_modules/
+outputs/
+.DS_Store

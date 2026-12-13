@@ -1,0 +1,4 @@
+interface:
+  display_name: "科普视频工作室"
+  short_description: "制作 Blender 与 Remotion 联合渲染的中文科普视频"
+  default_prompt: "使用 $explainer-studio 将我的主题制作成科普视频。"
