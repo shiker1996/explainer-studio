@@ -1,5 +1,7 @@
 # Explainer Studio
 
+**简体中文** · [English](README.en.md)
+
 给 Codex 使用的中文科普视频制作技能。把一个主题做成可编辑的竖屏工程，先审文案，再看样片，最后交付带旁白的 MP4 和独立 SRT。三维镜头使用 Blender Cycles，文字、图表、字幕和合成使用 Remotion。纯二维视频可以跳过 Blender。
 
 ## 安装
